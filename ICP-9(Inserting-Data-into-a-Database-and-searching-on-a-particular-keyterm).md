@@ -4,7 +4,7 @@
 
 ****Team 8_2****
 
-****wiki link : ****
+wiki link: https://github.com/Harish-Chandra95/icp---9/wiki/Icp-9
 
 ****Sai Nagarjuna Kolla****
 
@@ -12,7 +12,19 @@
 
 ****Team 8_2****
 
-Inserting the data to Mongo Database and searching the data based on a particular keyterm and obtaining specific results.
+****Steps Followed:****
+
+1. Created a node js application and installed the required packages to connect to the Mongo Database.
+
+2. Created an account in the Mlab and Created a Database and setup a user with username and password.
+
+3. Using the URL generated we can connect the database with application.
+
+4. Give the required parameters and the required data and insert it into DB collection.
+
+5. Search using a specific parameter from the collection and get the get the required data from the database.
+
+
 
 01 mongo DB  connected to server
 
